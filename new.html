@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品展示</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #000;
+            color: #fff;
+            font-family: 'Arial', sans-serif;
+            overflow-x: hidden;
+            padding: 20px 0;
+        }
+
+        .container {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .box {
+            width: 100%;
+            max-width: 1080px;
+            position: relative;
+            background: rgba(255, 255, 255, 0.1);
+            overflow: hidden;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box-image {
+            width: auto;
+            height: auto;
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .section-title {
+            width: 100%;
+            max-width: 1080px;
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+            color: #fff;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .back-button {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            padding: 10px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            backdrop-filter: blur(5px);
+            transition: all 0.3s ease;
+        }
+
+        .back-button:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <a href="index.html" class="back-button">返回首页</a>
+    <div class="container">
+        <div class="box">
+            <img src="./img2/fengmain1.jpg" alt="封面" class="box-image">
+        </div>
+        <!-- 海报设计部分 -->
+        <div class="section-title">海报设计作品部分</div>
+        <div class="box">
+            <img src="./hb/1.png" alt="海报作品1" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/2.png" alt="海报作品2" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/3.png" alt="海报作品3" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/4.png" alt="海报作品4" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/5.png" alt="海报作品5" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/6.png" alt="海报作品6" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/7.png" alt="海报作品7" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/8.png" alt="海报作品8" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/9.png" alt="海报作品9" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/10.png" alt="海报作品10" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/11.png" alt="海报作品11" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/12.png" alt="海报作品12" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/13.png" alt="海报作品13" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/14.png" alt="海报作品14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/15.png" alt="海报作品15" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/16.png" alt="海报作品16" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/17.png" alt="海报作品17" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/18.png" alt="海报作品18" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/19.png" alt="海报作品19" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/20.png" alt="海报作品20" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/21.png" alt="海报作品21" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/22.png" alt="海报作品22" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./hb/23.png" alt="海报作品23" class="box-image">
+        </div>
+
+        <!-- IP设计部分 -->
+        <div class="section-title">IP设计作品部分</div>
+        <div class="box">
+            <img src="./ip/xiaodui1.jpg" alt="小队IP设计1" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/xiaodui2.jpg" alt="小队IP设计2" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/xiaodui3.jpg" alt="小队IP设计3" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/xiaodui4.jpg" alt="小队IP设计4" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/xiaodui5.jpg" alt="小队IP设计5" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/xiaodui6.jpg" alt="小队IP设计6" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi1.jpg" alt="知知IP设计1" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi2.jpg" alt="知知IP设计2" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi3.jpg" alt="知知IP设计3" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi4.jpg" alt="知知IP设计4" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi5.jpg" alt="知知IP设计5" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi6.jpg" alt="知知IP设计6" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi7.jpg" alt="知知IP设计7" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi8.png" alt="知知IP设计8" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi9.png" alt="知知IP设计9" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi10.jpg" alt="知知IP设计10" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi11.jpg" alt="知知IP设计11" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi11.jpg" alt="知知IP设计12" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi12.jpg" alt="知知IP设计13" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi13.jpg" alt="知知IP设计14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi14.jpg" alt="知知IP设计14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi15.jpg" alt="知知IP设计14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi16.jpg" alt="知知IP设计14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi17.jpg" alt="知知IP设计14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi18.jpg" alt="知知IP设计14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi19.jpg" alt="知知IP设计14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi20.jpg" alt="知知IP设计14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi21.jpg" alt="知知IP设计14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi22.jpg" alt="知知IP设计14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi23.jpg" alt="知知IP设计14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi24.jpg" alt="知知IP设计14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi25.jpg" alt="知知IP设计14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./ip/zhizhi26.jpg" alt="知知IP设计14" class="box-image">
+        </div>
+        
+        
+        
+        
+        
+
+        <!-- 品牌设计部分 -->
+        <div class="section-title">品牌设计作品部分</div>
+        
+       
+        <div class="box">
+            <img src="./pp/maoniu-03.jpg" alt="毛牛品牌设计1" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/maoniu-04.jpg" alt="毛牛品牌设计2" class="box-image">
+        </div>
+        
+        <div class="box">
+            <img src="./pp/maoniu-06.jpg" alt="毛牛品牌设计4" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/maoniu-07.jpg" alt="毛牛品牌设计5" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/maoniu-08.jpg" alt="毛牛品牌设计6" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/maoniu-09.jpg" alt="毛牛品牌设计7" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/maoniu-10.jpg" alt="毛牛品牌设计8" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/maoniu-11.jpg" alt="毛牛品牌设计9" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/maoniu-12.jpg" alt="毛牛品牌设计10" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/maoniu-13.jpg" alt="毛牛品牌设计11" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/maoniu-14.jpg" alt="毛牛品牌设计12" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/maoniu-15.jpg" alt="毛牛品牌设计13" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/maoniu-16.jpg" alt="毛牛品牌设计14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/maoniu-17.jpg" alt="毛牛品牌设计15" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/dj-1.jpg" alt="DJ品牌设计1" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/dj-2.jpg" alt="DJ品牌设计2" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/dj-3.jpg" alt="DJ品牌设计3" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/dj-4.jpg" alt="DJ品牌设计4" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/dj-5.jpg" alt="DJ品牌设计5" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/dj-6.jpg" alt="DJ品牌设计6" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/dj-7.jpg" alt="DJ品牌设计7" class="box-image">
+        </div>
+        
+        <div class="box">
+            <img src="./pp/dj-9.jpg" alt="DJ品牌设计9" class="box-image">
+        </div>
+        
+        <div class="box">
+            <img src="./pp/dj-11.jpg" alt="DJ品牌设计11" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/dj-12.jpg" alt="DJ品牌设计12" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/dj-13.jpg" alt="DJ品牌设计13" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/dj-14.jpg" alt="DJ品牌设计14" class="box-image">
+        </div>
+       
+        <div class="box">
+            <img src="./pp/dj-16.jpg" alt="DJ品牌设计16" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/dj-17.jpg" alt="DJ品牌设计17" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./pp/maoniu-05.jpg" alt="毛牛品牌设计3" class="box-image">
+        </div>
+
+        <!-- 包装设计部分 -->
+        <div class="section-title">包装设计作品部分</div>
+        <div class="box">
+            <img src="./bz/cat-1.jpg" alt="猫咪包装设计1" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-2.jpg" alt="猫咪包装设计2" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-3.jpg" alt="猫咪包装设计3" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-4.jpg" alt="猫咪包装设计4" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-5.jpg" alt="猫咪包装设计5" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-6.jpg" alt="猫咪包装设计6" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-7.jpg" alt="猫咪包装设计7" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-8.jpg" alt="猫咪包装设计8" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-9.jpg" alt="猫咪包装设计9" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-10.jpg" alt="猫咪包装设计10" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-11.jpg" alt="猫咪包装设计11" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-12.jpg" alt="猫咪包装设计12" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-13.jpg" alt="猫咪包装设计13" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-14.jpg" alt="猫咪包装设计14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-15.jpg" alt="猫咪包装设计15" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-16.jpg" alt="猫咪包装设计16" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-17.jpg" alt="猫咪包装设计17" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-18.jpg" alt="猫咪包装设计18" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-20.jpg" alt="猫咪包装设计19" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-21.jpg" alt="猫咪包装设计20" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-22.jpg" alt="猫咪包装设计21" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./bz/cat-23.jpg" alt="猫咪包装设计22" class="box-image">
+        </div>
+
+        <!-- 插画设计部分 -->
+        <div class="section-title">插画设计作品部分</div>
+        <div class="box">
+            <img src="./chahua/chahua1.png" alt="插画作品1" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua2.png" alt="插画作品2" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua3.jpg" alt="插画作品3" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua4.png" alt="插画作品4" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua5.jpg" alt="插画作品5" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua6.png" alt="插画作品6" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua7.jpg" alt="插画作品7" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua8.png" alt="插画作品8" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua9.png" alt="插画作品9" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua10.png" alt="插画作品10" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua11.jpg" alt="插画作品11" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua12.jpg" alt="插画作品12" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua13.jpg" alt="插画作品13" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua14.jpg" alt="插画作品14" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua15.jpg" alt="插画作品15" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua16.png" alt="插画作品16" class="box-image">
+        </div>
+        <div class="box">
+            <img src="./chahua/chahua17.png" alt="插画作品17" class="box-image">
+        </div>
+    </div>
+</body>
+</html> 

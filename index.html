@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品集展示</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="stripe-animation">
+        <div class="stripe"></div>
+        <div class="stripe"></div>
+        <div class="stripe"></div>
+        <div class="stripe"></div>
+        <div class="stripe"></div>
+        <div class="stripe"></div>
+        <div class="stripe"></div>
+        <div class="stripe"></div>
+        <div class="stripe"></div>
+        <div class="stripe"></div>
+    </div>
+    <div class="cursor-trail"></div>
+    <a href="new.html" class="view-mode-link">切换展示模式</a>
+    <a href="new.html" class="more-button">more</a>
+    <div class="cards-container">
+        <div id="poster" class="card">海报</div>
+        <div id="ip" class="card">IP</div>
+        <div id="brand" class="card">品牌</div>
+        <div id="packaging" class="card">包装</div>
+        <div id="illustration" class="card">插画</div>
+    </div>
+    <div class="overlay"></div>
+
+    <script>
+        // 鼠标拖尾效果
+        const cursor = document.querySelector('.cursor-trail');
+        const trailDots = [];
+        const numDots = 20;  // 恢复拖尾点数量
+        let mouseX = 0;
+        let mouseY = 0;
+        let cursorX = 0;
+        let cursorY = 0;
+
+        // 创建拖尾点
+        for (let i = 0; i < numDots; i++) {
+            const dot = document.createElement('div');
+            dot.className = 'trail-dot';
+            document.body.appendChild(dot);
+            trailDots.push({
+                element: dot,
+                x: 0,
+                y: 0
+            });
+        }
+
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+        });
+
+        function animateCursor() {
+            // 更新主光标位置
+            const dx = mouseX - cursorX;
+            const dy = mouseY - cursorY;
+            cursorX += dx * 0.4;  // 恢复跟随速度
+            cursorY += dy * 0.4;
+            cursor.style.left = `${cursorX}px`;
+            cursor.style.top = `${cursorY}px`;
+
+            // 更新拖尾点位置
+            let prevX = cursorX;
+            let prevY = cursorY;
+
+            trailDots.forEach((dot, index) => {
+                const targetX = prevX;
+                const targetY = prevY;
+                const dx = targetX - dot.x;
+                const dy = targetY - dot.y;
+                
+                dot.x += dx * 0.4;  // 恢复跟随速度
+                dot.y += dy * 0.4;
+                
+                dot.element.style.left = `${dot.x}px`;
+                dot.element.style.top = `${dot.y}px`;
+                dot.element.style.opacity = 1 - (index / numDots) * 0.8;  // 恢复透明度渐变
+                
+                prevX = dot.x;
+                prevY = dot.y;
+            });
+
+            requestAnimationFrame(animateCursor);
+        }
+
+        animateCursor();
+
+        const cards = document.querySelectorAll('.card');
+        const overlay = document.querySelector('.overlay');
+
+        // 设置每个卡片的CSS变量
+        const cardTransforms = {
+            poster: { rotate: '-23deg', translateX: '-400px', translateY: '-50px' },
+            ip: { rotate: '-15deg', translateX: '-200px', translateY: '-50px' },
+            brand: { rotate: '0deg', translateX: '0', translateY: '-50px' },
+            packaging: { rotate: '15deg', translateX: '200px', translateY: '-50px' },
+            illustration: { rotate: '23deg', translateX: '400px', translateY: '-50px' }
+        };
+
+        cards.forEach(card => {
+            const transform = cardTransforms[card.id];
+            card.style.setProperty('--rotate', transform.rotate);
+            card.style.setProperty('--translateX', transform.translateX);
+            card.style.setProperty('--translateY', transform.translateY);
+        });
+
+        // 页面加载时添加初始动画类
+        window.addEventListener('load', () => {
+            cards.forEach(card => {
+                card.classList.add('init');
+            });
+        });
+
+        cards.forEach(card => {
+            card.addEventListener('click', () => {
+                card.classList.add('active');
+                overlay.classList.add('active');
+
+                setTimeout(() => {
+                    window.location.href = `${card.id}.html`;
+                }, 800);
+            });
+
+            card.addEventListener('mouseenter', () => {
+                const transform = cardTransforms[card.id];
+                card.style.transform = `rotate(${transform.rotate}) translateX(${transform.translateX}) translateY(${transform.translateY}) scale(1.12)`;
+                card.classList.add('fade-in');
+                card.classList.remove('fade-out');
+                
+                // 其他卡片降低透明度
+                cards.forEach(otherCard => {
+                    if (otherCard !== card) {
+                        otherCard.classList.add('fade-out');
+                        otherCard.classList.remove('fade-in');
+                    }
+                });
+            });
+
+            card.addEventListener('mouseleave', () => {
+                const transform = cardTransforms[card.id];
+                card.style.transform = `rotate(${transform.rotate}) translateX(${transform.translateX}) translateY(${transform.translateY})`;
+                card.classList.remove('fade-in');
+                card.classList.remove('fade-out');
+                
+                // 恢复其他卡片的透明度
+                cards.forEach(otherCard => {
+                    otherCard.classList.remove('fade-out');
+                    otherCard.classList.remove('fade-in');
+                });
+            });
+        });
+
+        // 视差效果：仅在未悬浮和未点击时生效
+        document.addEventListener('mousemove', (e) => {
+            const mouseX = e.clientX / window.innerWidth - 0.5;
+            const mouseY = e.clientY / window.innerHeight - 0.5;
+
+            cards.forEach(card => {
+                if (!card.matches(':hover')) {
+                    const transform = cardTransforms[card.id];
+                    const deltaX = mouseX * 20;
+                    const deltaY = mouseY * 20;
+                    const rotate = parseFloat(transform.rotate);
+                    const newRotate = rotate + deltaX * 0.5;
+                    
+                    card.style.transform = `rotate(${newRotate}deg) translateX(${transform.translateX}) translateY(${transform.translateY}) translate(${deltaX}px, ${deltaY}px)`;
+                } else {
+                    card.style.transform = '';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
